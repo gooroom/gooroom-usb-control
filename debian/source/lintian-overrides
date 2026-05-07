@@ -1,0 +1,4 @@
+gooroom-usb-control source: no-nmu-in-changelog
+gooroom-usb-control source: source-nmu-has-incorrect-version-number
+gooroom-usb-control source: latest-debian-changelog-entry-without-new-date
+gooroom-usb-control source: unknown-field Original-Maintainer
