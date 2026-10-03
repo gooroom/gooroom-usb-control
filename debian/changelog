@@ -1,3 +1,9 @@
+gooroom-usb-control (5.1.0+grm5u1) gooroom-5.0; urgency=medium
+
+  * [#1430] Accept USB signals only from the GRAC service.
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Sat, 03 Oct 2026 18:39:58 +0900
+
 gooroom-usb-control (5.0.0+grm5u1) gooroom-5.0; urgency=medium
 
   * local package: Release for gooroom-5.0
